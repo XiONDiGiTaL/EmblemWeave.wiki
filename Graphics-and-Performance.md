@@ -64,15 +64,15 @@ an explanation.
 
 The **Performance** page and the engine's F1 Performance tab control:
 
-- **Adaptive Performance Controller** — a 300-frame window classifies CPU, GPU, VRAM, streaming, shader-compilation,
+- **Adaptive Performance Controller**: a 300-frame window classifies CPU, GPU, VRAM, streaming, shader-compilation,
   scheduling and synchronization pressure. It reports average FPS, 1 % and 0.1 % lows, P50/P95/P99, CPU/GPU/upload/replay
   time and shader backlog, and writes `play/perf_status.json` once a second.
-- **Frame-Time Stability** — recurring spikes are counted and a detail increase is held back until a spike settles. The
+- **Frame-Time Stability**: recurring spikes are counted and a detail increase is held back until a spike settles. The
   controller adds no synchronization to the frame loop.
-- **Scene-aware profiles** — exploration, crowded, combat, cinematic, menu and loading are recognised from workload
+- **Scene-aware profiles**: exploration, crowded, combat, cinematic, menu and loading are recognised from workload
   shape, not location names. Combat and cinematics resist detail changes; an override exists for A/B runs.
-- **Modes** — Automatic, Conservative, Balanced, Aggressive and Manual. Manual never actuates.
-- **Adaptive texture detail (experimental)** — a sampler LOD offset moves toward cheaper mips under sustained GPU/VRAM
+- **Modes**: Automatic, Conservative, Balanced, Aggressive and Manual. Manual never actuates.
+- **Adaptive texture detail (experimental)**: a sampler LOD offset moves toward cheaper mips under sustained GPU/VRAM
   pressure and is released when pressure ends. Your `[nvn] lod_bias` is never rewritten.
 
 The controller's report is infrastructure for measurement. **No gameplay FPS gain is claimed for 0.1.41**; representative

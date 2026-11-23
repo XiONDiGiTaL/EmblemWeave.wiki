@@ -85,8 +85,8 @@ While playing:
 Use **Overview → Update now** (or **About → Updates**). The updater replaces the launcher, docs and engine sources and
 restarts once. It keeps:
 
-- `data/` — settings, saves, decoded modules, logs;
-- `engine/fefw-recomp/game-build/` — the built `fefw.exe`;
+- `data/`: settings, saves, decoded modules, logs;
+- `engine/fefw-recomp/game-build/`: the built `fefw.exe`;
 - fetched tools and third-party sources.
 
 An in-place update records the existing build as carried forward, so a launcher-only update does not force a rebuild.

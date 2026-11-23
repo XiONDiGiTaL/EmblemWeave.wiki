@@ -9,10 +9,10 @@ What is true today:
 
 | Piece | Status |
 | --- | --- |
-| Launcher type-checks for `x86_64-unknown-linux-gnu` | **Yes** — `cargo check` exits 0 |
-| Launcher links on Linux | **Yes** — a debug binary links with the Wayland/X11/EGL development packages |
-| Launcher opens a window | **Yes, under WSLg** — 1440×900 on X11 and a Wayland `xdg_toplevel`, no errors |
-| Engine builds natively on Linux | **No** — the build path forces a platform-only target; the runtime still has a large Win32 surface and MSVC-lifted static libraries |
+| Launcher type-checks for `x86_64-unknown-linux-gnu` | **Yes**: `cargo check` exits 0 |
+| Launcher links on Linux | **Yes**: a debug binary links with the Wayland/X11/EGL development packages |
+| Launcher opens a window | **Yes, under WSLg**: 1440×900 on X11 and a Wayland `xdg_toplevel`, no errors |
+| Engine builds natively on Linux | **No**: the build path forces a platform-only target; the runtime still has a large Win32 surface and MSVC-lifted static libraries |
 | Gameplay, saves, audio, cinematics on Linux | **Not tested** |
 | Steam Deck | **Not tested on hardware**; the Proton route below is a documented route, not a verified recipe |
 
@@ -113,8 +113,8 @@ watches the first frames. The log is `…/EmblemWeave/play/fefw.log`.
 
 ## What does not work on the Deck
 
-- **Build the game** and **Install the missing build tools** — both need Windows tooling.
-- **Recompilation page edits** — they need the dump and a C++ compiler.
+- **Build the game** and **Install the missing build tools** both need Windows tooling.
+- **Recompilation page edits** need the dump and a C++ compiler.
 - Anything that expects a Windows drive letter other than `Z:` or `C:`.
 
 ## If it does not start

@@ -20,7 +20,7 @@ replaces there first.
 A **profile** is a named copy of a save. Use the Saves page to:
 
 - **keep the current save** under a name;
-- **load** any profile later — the current save is backed up before it is replaced;
+- **load** any profile later; the current save is backed up before it is replaced;
 - see each profile's **automatic portrait**, which follows the route lord recorded in its newest readable save (Cai,
   Dietrich, Theodora, Leda or Eshmel);
 - change that portrait with the small pencil on the card, or through **Manage Saves**.

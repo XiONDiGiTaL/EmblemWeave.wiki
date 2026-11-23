@@ -1,7 +1,7 @@
 # Building the Game
 
 EmblemWeave is an **ahead-of-time recompiler**. "Build the game" translates the game's AArch64 code to C++, compiles it
-with a native runtime, and links `fefw.exe`. After that, **Play** starts the built executable — the dump is read, never
+with a native runtime, and links `fefw.exe`. After that, **Play** starts the built executable. The dump is read, never
 modified.
 
 ## The pipeline
@@ -25,8 +25,7 @@ compile, verify, prepare*. Each stage reports progress and writes its own log.
 4. Close other memory-heavy programs if the machine is small.
 
 The launcher probes Visual Studio through `vswhere`, reads the MSVC toolset and Windows SDK from `vcvars`, and checks
-LLVM, CMake, Ninja and Python. It also compiles and links a one-file probe with the detected compiler before starting —
-so a mismatched toolchain fails in seconds, not twenty minutes in.
+LLVM, CMake, Ninja and Python. It also compiles and links a one-file probe with the detected compiler before starting, so a mismatched toolchain fails in seconds, not twenty minutes in.
 
 ## What a build produces
 

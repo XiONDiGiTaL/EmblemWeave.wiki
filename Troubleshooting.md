@@ -7,10 +7,10 @@ come up most often.
 
 | What | Where |
 | --- | --- |
-| Launcher task logs | `data/logs/` (portable) or `%APPDATA%\EmblemWeave\logs\` — one file per task, with the full output of every tool it ran |
+| Launcher task logs | `data/logs/` (portable) or `%APPDATA%\EmblemWeave\logs\`: one file per task, with the full output of every tool it ran |
 | Game log | `data/play/fefw.log` (portable) or `%APPDATA%\EmblemWeave\play\fefw.log` |
 | Diagnostics | **Diagnostics → Activity log → Log files** names and opens the folder |
-| Report bundle | **Troubleshooter → Create report bundle** writes a timestamped `.zip` under `reports/` |
+| Report bundle | **Troubleshooter → Create report bundle** writes a timestamped `.zip` under `data/reports/` (or the profile folder) |
 | Fatal report | `fefw_fatal.txt` next to the game executable for a refused or aborted run |
 
 The report bundle contains settings, logs, the game log and any freeze/crash report. **Nothing is uploaded**; attach the
@@ -36,11 +36,11 @@ rebuilding** below.
 The `engine` log holds the whole output. The launcher shows the line that explains the failure, not the summary at the
 end. Common causes:
 
-- **CMake older than 3.25** — `winget upgrade Kitware.CMake`, restart the launcher.
-- **Visual Studio 2019 or older** — its C++ library has no `<bit>` header. Install 2022 Build Tools.
-- **No Windows SDK** — add **Windows 11 SDK** in the Visual Studio Installer.
-- **A stale CMake cache** — the launcher clears an unusable cache once by itself.
-- **A path with `&`, spaces, parentheses or a long name** — fixed in 0.1.39+: the launcher builds through a temporary
+- **CMake older than 3.25**: `winget upgrade Kitware.CMake`, restart the launcher.
+- **Visual Studio 2019 or older**: its C++ library has no `<bit>` header. Install 2022 Build Tools.
+- **No Windows SDK**: add **Windows 11 SDK** in the Visual Studio Installer.
+- **A stale CMake cache**: the launcher clears an unusable cache once by itself.
+- **A path with `&`, spaces, parentheses or a long name**: this was fixed in 0.1.39+. The launcher builds through a temporary
   short junction. If a junction cannot be made, it names the character and the remedy.
 
 ### The picture is black while the sound plays

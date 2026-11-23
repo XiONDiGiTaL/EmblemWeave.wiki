@@ -41,19 +41,19 @@ contact route; the project responds to valid notices.
 
 ## Credits
 
-- **[XiØN](https://github.com/XiONDiGiTaL)** — creator, project lead, architecture and design.
-- **[Goldoire](https://github.com/Goldoire/fefw-recomp)** — fefw-recomp, the baseline engine, and its contributors. The
+- **[XiØN](https://github.com/XiONDiGiTaL)**: creator, project lead, architecture and design.
+- **[Goldoire](https://github.com/Goldoire/fefw-recomp)**: fefw-recomp, the baseline engine, and its contributors. The
   original repository is offline; EmblemWeave continues from the snapshot in `engine/`.
-- **[Obersteinn](https://github.com/Obersteinn)** — preserved the final fefw-recomp 0.2.0 release, its build tools and
+- **[Obersteinn](https://github.com/Obersteinn)**: preserved the final fefw-recomp 0.2.0 release, its build tools and
   the tested-dump manifest.
-- **[ranbinrang-rgb](https://github.com/ranbinrang-rgb)** — code mods, the DLL interface (`nxrt/mod_api.h`), the mod
+- **[ranbinrang-rgb](https://github.com/ranbinrang-rgb)**: code mods, the DLL interface (`nxrt/mod_api.h`), the mod
   hook-site format and the loader.
-- **[Mi-Kel](https://github.com/Mi-Kel)** — Code Mods API V4 and the F1 menu's Mods tab.
-- **[moistman7](https://github.com/moistman7)** — the GT tone-curve HDR patch, fefw-recomp 0.2.3/0.2.4 integration and
+- **[Mi-Kel](https://github.com/Mi-Kel)**: Code Mods API V4 and the F1 menu's Mods tab.
+- **[moistman7](https://github.com/moistman7)**: the GT tone-curve HDR patch, fefw-recomp 0.2.3/0.2.4 integration and
   replay/HDR/sampler improvements.
-- **[metrist38](https://github.com/metrist38/fefw-recomp)** — maintains the fefw-recomp fork that supplies updates
+- **[metrist38](https://github.com/metrist38/fefw-recomp)**: maintains the fefw-recomp fork that supplies updates
   beyond 0.2.0.
-- **[xinthefreefallxai](https://github.com/xinthefreefallxai/ObeliskChamber)** — another fork extending fefw-recomp's
+- **[xinthefreefallxai](https://github.com/xinthefreefallxai/ObeliskChamber)**: another fork extending fefw-recomp's
   life.
 
 ### Third-party projects

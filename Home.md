@@ -13,12 +13,12 @@
 
 EmblemWeave builds *Fire Emblem: Fortune's Weave* from **your own dump** and plays it natively on Windows. It is a
 launcher wrapped around the **fefw-recomp** engine: it validates your game data, drives the recompilation pipeline,
-compiles the game, starts it, and manages everything around it — saves, profiles, mods, cheats, graphics settings and
+compiles the game, starts it, and manages everything around it: saves, profiles, mods, cheats, graphics settings and
 diagnostics.
 
 It contains **no game code, no assets, no firmware and no keys**. It only reads the copy you provide.
 
-> **Current release: 0.1.41** — playable, tested on an AMD Radeon RX 7900 XT at about 60 fps with sound and cutscenes.
+> **Current release: 0.1.41.** Playable, tested on an AMD Radeon RX 7900 XT at about 60 fps with sound and cutscenes.
 > See the [release notes](https://github.com/XiONDiGiTaL/EmblemWeave/releases) and
 > [status](https://github.com/XiONDiGiTaL/EmblemWeave/blob/main/docs/STATUS.md).
 
@@ -28,7 +28,7 @@ It contains **no game code, no assets, no firmware and no keys**. It only reads 
    [Releases](https://github.com/XiONDiGiTaL/EmblemWeave/releases) and unzip it anywhere.
 2. Run **`EmblemWeave.exe`**. The release is portable by default: settings, saves, builds and logs stay in `data`
    beside the executable.
-3. On **Game Setup**, choose your dump — a `.nup`, `.nx`, plaintext `.nsp`, plaintext `.xci`, or an extracted folder.
+3. On **Game Setup**, choose your dump: a `.nup`, `.nx`, plaintext `.nsp`, plaintext `.xci`, or an extracted folder.
 4. Press **Build the game** once on **Overview**, then **Play**.
 
 The build needs the Visual Studio C++ tools, LLVM, CMake and Ninja. The launcher checks each one, offers the exact

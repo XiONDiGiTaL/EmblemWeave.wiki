@@ -6,7 +6,7 @@
 | --- | --- |
 | **Operating system** | Windows 10 or 11, 64-bit |
 | **Graphics** | A GPU with a **Vulkan 1.3** driver. AMD RADV/Adrenalin, NVIDIA and Intel drivers are supported; upscalers are optional |
-| **Processor** | x86-64 with **SSE4.2, POPCNT and CMPXCHG16B** — Intel Nehalem (2008) or AMD Bulldozer (2011) and newer |
+| **Processor** | x86-64 with **SSE4.2, POPCNT and CMPXCHG16B**: Intel Nehalem (2008) or AMD Bulldozer (2011) and newer |
 | **Faster build target** | **FMA3 + AVX** (Intel Haswell 2013, AMD Piledriver 2012) |
 | **Memory** | **8 GB minimum**, 16 GB recommended |
 | **Storage** | About **30 GB** for game data, plus build output and caches |

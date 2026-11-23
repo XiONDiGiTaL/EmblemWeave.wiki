@@ -2,9 +2,9 @@
 
 EmblemWeave has two layers that share a format parser and nothing else:
 
-1. **The launcher** (`apps/emblemweave`, Rust + egui) — finds and validates your data, drives the build, manages saves,
+1. **The launcher** (`apps/emblemweave`, Rust + egui): finds and validates your data, drives the build, manages saves,
    mods, cheats and settings.
-2. **The engine** (`engine/fefw-recomp`, C++ + Vulkan) — the recompiler, the lifted game code and the runtime that
+2. **The engine** (`engine/fefw-recomp`, C++ + Vulkan): the recompiler, the lifted game code and the runtime that
    executes it.
 
 > **The launcher is not the runtime.** Redirecting Build or Play to the experimental Rust runtime is not supported.
@@ -57,14 +57,14 @@ fefw.exe: module mapping, console SDK start-up, kernel/service HLE,
 
 Organised by responsibility:
 
-- `config` — versioned, atomic settings with recovery from a damaged file;
-- `theme` — palettes, type and spacing tokens;
-- `widgets` — shared liquid-glass components;
-- `gamedata` — detection and validation;
-- `toolchain` — Visual Studio through `vswhere`, the MSVC toolset and SDK through `vcvars`, LLVM, CMake, Ninja, and a
+- `config`: versioned, atomic settings with recovery from a damaged file;
+- `theme`: palettes, type and spacing tokens;
+- `widgets`: shared liquid-glass components;
+- `gamedata`: detection and validation;
+- `toolchain`: Visual Studio through `vswhere`, the MSVC toolset and SDK through `vcvars`, LLVM, CMake, Ninja, and a
   one-file compile-and-link probe;
-- `jobs` — background work with staged progress and cancellation;
-- `pages/` — one module per page.
+- `jobs`: background work with staged progress and cancellation;
+- `pages/`: one module per page.
 
 Long operations never run on the interface thread.
 

@@ -9,12 +9,12 @@ and the runtime stand, and a live game log. It opens at **1440×900** and works 
 
 A new install starts in **Standard** mode:
 
-- **Home** — Overview
-- **Game** — Game Setup, Requirements
-- **Library** — Saves, Mods, Cheats
-- **Runtime** — Graphics, Audio, Controls
-- **System** — Troubleshooter
-- **Settings** — Appearance, About
+- **Home**: Overview
+- **Game**: Game Setup, Requirements
+- **Library**: Saves, Mods, Cheats
+- **Runtime**: Graphics, Audio, Controls
+- **System**: Troubleshooter
+- **Settings**: Appearance, About
 
 **Appearance → Interface → Advanced** adds **Recompilation**, **Diagnostics** and **Game Log** without moving files or
 changing settings. A direct link to one of those pages reveals Advanced automatically. The choice is saved.
