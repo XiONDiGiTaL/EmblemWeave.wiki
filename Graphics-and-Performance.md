@@ -75,7 +75,7 @@ The **Performance** page and the engine's F1 Performance tab control:
 - **Adaptive texture detail (experimental)**: a sampler LOD offset moves toward cheaper mips under sustained GPU/VRAM
   pressure and is released when pressure ends. Your `[nvn] lod_bias` is never rewritten.
 
-The controller's report is infrastructure for measurement. **No gameplay FPS gain is claimed for 0.1.41**; representative
+The controller's report is infrastructure for measurement. **No gameplay FPS gain is claimed for 0.1.46**; representative
 scene A/B captures were not run for that release.
 
 ## ReShade

@@ -18,16 +18,18 @@ diagnostics.
 
 It contains **no game code, no assets, no firmware and no keys**. It only reads the copy you provide.
 
-> **Current release: 0.1.41.** Playable, tested on an AMD Radeon RX 7900 XT at about 60 fps with sound and cutscenes.
-> See the [release notes](https://github.com/XiONDiGiTaL/EmblemWeave/releases) and
+> **Current release: 0.1.46.** Playable, tested on an AMD Radeon RX 7900 XT at about 60 fps with sound and cutscenes.
+> See the [0.1.46 release notes](https://github.com/XiONDiGiTaL/EmblemWeave/blob/main/docs/changelog/0.1.46.md),
+> the [releases page](https://github.com/XiONDiGiTaL/EmblemWeave/releases) and
 > [status](https://github.com/XiONDiGiTaL/EmblemWeave/blob/main/docs/STATUS.md).
 
 ## Quick start
 
 1. **Download** `EmblemWeave-<version>-windows-x64.zip` from
    [Releases](https://github.com/XiONDiGiTaL/EmblemWeave/releases) and unzip it anywhere.
-2. Run **`EmblemWeave.exe`**. The release is portable by default: settings, saves, builds and logs stay in `data`
-   beside the executable.
+2. Run **`EmblemWeave.exe`**. The release is portable by default: settings, saves, mods and logs stay in `data`
+   beside the executable. A RecompLauncher-managed install uses the launcher's `{data}` folder instead; **About →
+   Storage** names the active folder. In 0.1.46 the compiled engine build stays in the engine checkout.
 3. On **Game Setup**, choose your dump: a `.nup`, `.nx`, plaintext `.nsp`, plaintext `.xci`, or an extracted folder.
 4. Press **Build the game** once on **Overview**, then **Play**.
 
@@ -58,6 +60,14 @@ install command, and can fetch the redistributable pieces itself.
 | **[FAQ](FAQ)** | Short answers to the usual questions. |
 | **[Legal and Credits](Legal-and-Credits)** | GPL-3.0, disclaimer, privacy and the people behind it. |
 
+## Mirrors and fallback
+
+The source is mirrored at [GitLab](https://gitlab.com/XiONDiGiTaL/emblemweave),
+[GitGud](https://gitgud.io/xiondigital/EmblemWeave), [SourceCraft](https://sourcecraft.dev/xiondigital/emblemweave),
+[GitFlic](https://gitflic.ru/project/xiondigital-mirror/emblemweave) and
+[Disroot](https://git.disroot.org/XiONDiGiTaL/EmblemWeave). If the repository is unreachable, use the static
+[fallback page](https://emblemweave.xiondigital.workers.dev) or the [project site](https://xiondigital.net/EmblemWeave/).
+
 ## At a glance
 
 | | |
@@ -66,7 +76,7 @@ install command, and can fetch the redistributable pieces itself.
 | **Graphics** | Vulkan 1.3 GPU; upscalers optional |
 | **Processor** | x86-64 with SSE4.2, POPCNT and CMPXCHG16B; FMA3 + AVX get the faster build |
 | **Memory** | 8 GB minimum, 16 GB recommended |
-| **Storage** | About 30 GB for game data, plus build output |
+| **Storage** | About 30 GB for game data, plus build output (still in the engine tree in 0.1.46) |
 | **Game data** | Your own legally obtained copy |
 | **Licence** | GPL-3.0-only (launcher and engine); third-party components keep their own |
 

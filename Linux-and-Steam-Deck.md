@@ -95,8 +95,8 @@ save_dir = C:/users/steamuser/AppData/Roaming/EmblemWeave/save
 mods = mods
 
 [nvn]
-shader_cache = Z:/home/deck/EmblemWeave/EmblemWeave-v0.1.41/engine/fefw-recomp/work/shaders/spirv
-bc7_cache = Z:/home/deck/EmblemWeave/EmblemWeave-v0.1.41/engine/fefw-recomp/work/bc7_cache
+shader_cache = Z:/home/deck/EmblemWeave/EmblemWeave-v0.1.46/engine/fefw-recomp/work/shaders/spirv
+bc7_cache = Z:/home/deck/EmblemWeave/EmblemWeave-v0.1.46/engine/fefw-recomp/work/bc7_cache
 ```
 
 Keep forward slashes. Every key can also be set as an environment variable in Steam's launch options:

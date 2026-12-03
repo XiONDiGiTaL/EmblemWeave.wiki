@@ -76,6 +76,7 @@ Full syntax, conflict rules and the troubleshooting table:
 | --- | --- |
 | Portable | `data/play/mods/` |
 | Profile | `%APPDATA%\EmblemWeave\play\mods\` |
+| RecompLauncher-managed | `{data}/play/mods/` |
 
 The engine reads the folder named by `[fs] mods` in `fefw.ini`.
 

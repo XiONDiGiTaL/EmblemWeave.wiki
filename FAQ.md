@@ -76,7 +76,9 @@ issue yourself. Game dumps, saves and logs stay on your PC. See
 ### Where are my saves and logs?
 
 Portable install: `data/save/` and `data/logs/`. Profile install: `%APPDATA%\EmblemWeave\save\` and
-`%APPDATA%\EmblemWeave\logs\`. **About → Storage** shows the active folder.
+`%APPDATA%\EmblemWeave\logs\`. RecompLauncher-managed install: `{data}/save/` and `{data}/logs/`. **About → Storage**
+shows the active folder. In 0.1.46 the engine build stays in the engine checkout, and an existing save is not migrated
+into a new RecompLauncher folder automatically.
 
 ### The game opens but the picture is black.
 

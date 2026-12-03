@@ -17,6 +17,11 @@ wish, and unzip it anywhere.
   temporary copy when MSBuild would choke on the path.
 - A release zip contains `portable.txt`, so the install is **portable by default**.
 
+When RecompLauncher starts EmblemWeave, `RECOMPLAUNCHER_DATA` names the game's `{data}` folder and takes precedence over
+portable mode: settings, saves, mods and logs go there, **About → Storage** marks it RecompLauncher-managed, and
+`--portable` refuses instead of creating a second storage location. In 0.1.46 the compiled engine build stays in the
+engine checkout.
+
 ## 2. Run the launcher
 
 Run **`EmblemWeave.exe`**. In portable mode the launcher keeps its data beside itself:
@@ -67,7 +72,9 @@ The first build is the expensive step: it lifts the game's AArch64 code to C++, 
 modules, translates the shader corpus to SPIR-V, and links `fefw.exe`. Later builds reuse valid work.
 
 A build needs roughly **30 GB** for the game data and additional space for build output. Time depends on the CPU,
-memory and the number of compiler jobs the launcher chooses; on a small machine it can be tens of minutes.
+memory and the number of compiler jobs the launcher chooses; on a small machine it can be tens of minutes. In 0.1.46 the
+built game stays in `engine/fefw-recomp/game-build/`; the RecompLauncher `{data}` folder holds settings, saves, mods and
+logs, not the build.
 
 ## 5. Play
 
@@ -86,18 +93,21 @@ Use **Overview → Update now** (or **About → Updates**). The updater replaces
 restarts once. It keeps:
 
 - `data/`: settings, saves, decoded modules, logs;
+- the RecompLauncher `{data}` folder, when one is in use: not moved, copied or deleted;
 - `engine/fefw-recomp/game-build/`: the built `fefw.exe`;
 - fetched tools and third-party sources.
 
 An in-place update records the existing build as carried forward, so a launcher-only update does not force a rebuild.
 
 If you update by hand, unzip the new release into the same folder. To use a fresh folder, copy `data/` and `engine/`
-across, or point **Game Setup → Engine folder → Use another engine folder…** at the old engine.
+across, or point **Game Setup → Engine folder → Use another engine folder…** at the old engine. A save made before a
+switch to RecompLauncher storage stays in its old `data/save` or `%APPDATA%\EmblemWeave\save` folder; 0.1.46 does not
+migrate it automatically. Move it into `{data}/save`, or restore it from RecompLauncher's **Saves** tab.
 
 ## Uninstalling
 
-Delete the folder. Nothing is installed system-wide. Saves live in `data/save` (portable) or
-`%APPDATA%\EmblemWeave\save` (profile); copy them first if you want to keep them.
+Delete the folder. Nothing is installed system-wide. Saves live in `data/save` (portable), `%APPDATA%\EmblemWeave\save`
+(profile), or the RecompLauncher `{data}/save` folder; copy them first if you want to keep them.
 
 ## Next
 

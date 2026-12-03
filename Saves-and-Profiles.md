@@ -11,9 +11,12 @@ from Switch emulators, backups and a save editor.
 | --- | --- |
 | Portable (default) | `data/save/` beside `EmblemWeave.exe` |
 | Profile | `%APPDATA%\EmblemWeave\save\` |
+| RecompLauncher-managed | `{data}/save/` in the folder named by `RECOMPLAUNCHER_DATA` |
 
 **About → Storage** shows which one this copy uses. Backups live in `save/backups`; a profile load moves the save it
-replaces there first.
+replaces there first. A RecompLauncher-managed install keeps settings, saves, mods and logs in its `{data}` folder. In
+0.1.46 the compiled engine build stays in the engine checkout, and an existing save is not moved into `{data}`
+automatically; move it there, or restore it from RecompLauncher's **Saves** tab.
 
 ## Profiles
 
